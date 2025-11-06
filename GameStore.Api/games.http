@@ -1,0 +1,31 @@
+GET http://localhost:5106/games
+
+###
+GET http://localhost:5106/games/1
+
+###
+POST http://localhost:5106/games
+Content-Type: application/json
+
+{
+    "name" : "Sowmik Roy",
+    "genreId" : 3,
+    "price" : 29.99,
+    "releaseDate" : "2001-11-16"
+}
+
+###
+PUT http://localhost:5106/games/12
+Content-Type: application/json
+
+{
+    "name" : "sowmik roy updated",
+    "genreId" : 3,
+    "price" : 39.99,
+    "releaseDate" : "2013-10-29"
+}
+ 
+
+###
+DELETE http://localhost:5106/games/2
+
